@@ -1,0 +1,41 @@
+{
+  "news_sources": {
+    "newsapi": {
+      "enabled": true,
+      "categories": ["business", "technology"],
+      "language": "en",
+      "max_results": 20
+    },
+    "rss_feeds": {
+      "enabled": true,
+      "feeds": [
+        "https://feeds.finance.yahoo.com/rss/2.0/headline",
+        "https://www.cnbc.com/id/100003114/device/rss/rss.html",
+        "https://www.marketwatch.com/rss/topstories",
+        "https://www.bloomberg.com/feed/podcast/businessweek-daily.xml"
+      ]
+    }
+  },
+  "analysis": {
+    "use_ai": true,
+    "sentiment_weight": 0.4,
+    "relevance_weight": 0.3,
+    "recency_weight": 0.2,
+    "source_credibility_weight": 0.1
+  },
+  "trading": {
+    "confidence_threshold": 60,
+    "hold_range": 5,
+    "risk_tolerance": "moderate"
+  },
+  "symbols": {
+    "default": ["AAPL", "MSFT", "GOOGL", "TSLA", "AMZN", "NVDA", "META"],
+    "crypto": ["BTC-USD", "ETH-USD"],
+    "indices": ["SPY", "QQQ", "DIA"]
+  },
+  "output": {
+    "format": "rich",
+    "save_to_file": false,
+    "log_level": "INFO"
+  }
+}
